@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="sv" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Origin X | Creative Production & Marketing</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo" data-key="logo">ORIGIN X</div>
+        <div class="nav-links">
+            <a href="#about" data-key="nav_about">About</a>
+            <a href="#services" data-key="nav_services">Services</a>
+            <a href="#work" data-key="nav_work">Work</a>
+            <a href="#contact" class="btn-nav" data-key="nav_contact">Let's Talk</a>
+            <div class="lang-switch" id="langToggle">EN / AR</div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="video-container">
+            <video autoplay muted loop playsinline id="hero-video">
+                <!-- Placeholder cinematic video -->
+                <source src="https://joy1.videvo.net/videvo_files/video/free/2019-09/large_watermarked/190828_27_SuperTrees_Drone_003_preview.mp4" type="video/mp4">
+            </video>
+            <div class="overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="line" data-key="hero_line1">Origin X</span>
+                <span class="line sub" data-key="hero_line2">Creative Production & Marketing</span>
+            </h1>
+            <div class="hero-btns">
+                <a href="#contact" class="btn-primary magnetic" data-key="hero_cta">Start Project</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span data-key="scroll">Scroll</span>
+            <div class="line"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section dark-bg">
+        <div class="container">
+            <div class="section-header reveal-text">
+                <h2 data-key="about_title">We Craft Digital Legacies</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal-up">
+                    <p data-key="about_p1">Origin X is a high-end creative studio located at the intersection of art and technology. We don't just market brands; we sculpt identities that resonate globally.</p>
+                    <p data-key="about_p2">From Stockholm's minimalism to Dubai's opulence, we blend global aesthetics with local strategy to deliver results that matter.</p>
+                </div>
+                <div class="stats reveal-up">
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p data-key="stat1">Projects Delivered</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p data-key="stat2">Global Awards</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section dark-blue-bg">
+        <div class="container">
+            <div class="section-header reveal-text">
+                <h2 data-key="services_title">Our Expertise</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal-up">
+                    <div class="card-glow"></div>
+                    <h3 data-key="srv1">Branding & Rebranding</h3>
+                    <p data-key="srv1_desc">Strategic identity design that tells your story.</p>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="card-glow"></div>
+                    <h3 data-key="srv2">Video & Photo Production</h3>
+                    <p data-key="srv2_desc">Cinematic visuals for digital and broadcast.</p>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="card-glow"></div>
+                    <h3 data-key="srv3">Social Media Content</h3>
+                    <p data-key="srv3_desc">Scroll-stopping content strategies.</p>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="card-glow"></div>
+                    <h3 data-key="srv4">Web Design & 3D</h3>
+                    <p data-key="srv4_desc">Immersive digital experiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="work" class="section black-bg">
+        <div class="container">
+            <div class="process-wrapper">
+                <div class="process-header reveal-text">
+                    <h2 data-key="process_title">The Origin X Method</h2>
+                </div>
+                <div class="steps">
+                    <div class="step reveal-up">
+                        <span class="step-num">01</span>
+                        <h4 data-key="step1">Strategy</h4>
+                    </div>
+                    <div class="step reveal-up">
+                        <span class="step-num">02</span>
+                        <h4 data-key="step2">Production</h4>
+                    </div>
+                    <div class="step reveal-up">
+                        <span class="step-num">03</span>
+                        <h4 data-key="step3">Execution</h4>
+                    </div>
+                    <div class="step reveal-up">
+                        <span class="step-num">04</span>
+                        <h4 data-key="step4">Optimization</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-bg">
+        <div class="container center-text">
+            <h2 class="reveal-text" data-key="contact_title">Ready to Create?</h2>
+            <p class="reveal-up" data-key="contact_sub">Global availability. Fast response.</p>
+            <a href="mailto:hello@originx.com" class="btn-primary large magnetic reveal-up" data-key="contact_btn">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-flex">
+            <div class="footer-left">
+                <h3>ORIGIN X</h3>
+                <p>© 2023 Origin X Agency.</p>
+            </div>
+            <div class="footer-right">
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Behance</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
